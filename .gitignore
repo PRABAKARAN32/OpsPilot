@@ -1,0 +1,51 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Config with secrets (keep the file tracked if it's a template, ignore if it holds real values)
+# If config.py contains real secrets/keys, uncomment:
+# config.py
+
+# Database files (if using local SQLite/etc.)
+database/*.db
+database/*.sqlite3
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# MCP Inspector session artifacts (if any get written locally)
+.mcp-inspector/
